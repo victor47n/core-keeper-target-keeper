@@ -1,0 +1,22 @@
+{
+    "guid": "3f9c2a7e5b1d4e8aa06c7d12b94e5f30",
+    "name": "TargetKeeper",
+    "version": "1.0",
+    "displayName": "Target Keeper",
+    "skipSafetyChecks": false,
+    "disableScripts": false,
+    "accessesExtraAssemblies": true,
+    "disableHarmonyPatching": true,
+    "requiredOn": 0,
+    "files": [
+        {
+            "path": "Scripts/ModOptionsMenu.cs",
+            "guid": "c6777ddf7e1149658f5a733325f11fef"
+        },
+        {
+            "path": "Scripts/TargetKeeperMod.cs",
+            "guid": "a81d6c04f2e94b37b5c09e7d3a1f6824"
+        }
+    ],
+    "dependencies": []
+}

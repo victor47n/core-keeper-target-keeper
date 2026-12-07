@@ -1,0 +1,4 @@
+# Build output
+dist/
+tools/bin/
+tools/obj/
