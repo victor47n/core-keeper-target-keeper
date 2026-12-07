@@ -27,17 +27,31 @@ As teclas e o botão do controle podem ser trocados nos arquivos de configuraç�
 Só quem quer a mira. O mod roda no jogo de cada jogador: quem hospeda e os outros jogadores não precisam ter.
 
 [h2]Configuração[/h2]
-O jeito mais fácil é pelo jogo, em [i]Opções > Interface > Target Keeper[/i]. Se preferir, cada opção também é um arquivo na pasta [i]mods/TargetKeeper/[/i], dentro da pasta de saves do Core Keeper ([i]cfg-<opção>.json[/i]; altere o campo [i]"value"[/i]). O jogo relê os arquivos a cada poucos segundos. Algumas opções:
+O jeito mais fácil é pelo jogo, em [i]Opções > Interface > Target Keeper[/i]. Se preferir, cada opção também é um arquivo na pasta [i]mods/TargetKeeper/[/i], dentro da pasta de saves do Core Keeper ([i]cfg-<opção>.json[/i]; altere o campo [i]"value"[/i]). O jogo relê os arquivos a cada poucos segundos.
+
+Abaixo, cada opção aparece com o nome que ela tem no menu do jogo e, entre parênteses, o nome no arquivo:
 [list]
-[*][i]autoAimAtStart[/i] (padrão false): já começa o jogo com a mira automática ligada.
-[*][i]targetingRange[/i] (padrão 12): alcance da mira, em blocos.
-[*][i]onlyHostile[/i] (padrão true): só mira em inimigos hostis a você.
-[*][i]dangerPriority[/i] (padrão 1): 0 = só o mais perto, 1 = leve, 2 = forte preferência por quem está lutando com você.
-[*][i]bossPriority[/i] (padrão false): chefes antes dos capangas.
-[*][i]meleeRange[/i] (padrão 6): alcance da mira automática com arma corpo a corpo.
-[*][i]leadTarget[/i] (padrão true): mira à frente de inimigo em movimento, com armas de longe.
-[*][i]requireLineOfSight[/i] (padrão true): ignora inimigos atrás de parede.
-[*][i]toggleKey[/i], [i]lockKey[/i], [i]gamepadButton[/i], [i]gamepadModifier[/i]: teclas e botão do controle.
+[*][b]Mira automática ao iniciar[/b] ([i]autoAimAtStart[/i], padrão desligado): já começa o jogo com a mira automática ligada.
+[*][b]Alcance da mira[/b] ([i]targetingRange[/i], padrão 12): alcance da mira, em blocos.
+[*][b]Só inimigos hostis[/b] ([i]onlyHostile[/i], padrão ligado): só mira em inimigos hostis a você.
+[*][b]Ignorar inimigos atrás de paredes[/b] ([i]requireLineOfSight[/i], padrão ligado).
+[*][b]Só enquanto ataca[/b] ([i]onlyWhileAttacking[/i], padrão ligado): a mira só vira enquanto o botão de ataque está apertado.
+[*][b]Só com armas[/b] ([i]weaponsOnly[/i], padrão ligado): não vale para picareta e outras ferramentas.
+[*][b]Preferir onde eu miro[/b] ([i]directionBias[/i], padrão 1): 0 = só o mais perto; quanto maior, mais ela prefere inimigos na direção em que você mira.
+[*][b]Prioridade por perigo[/b] ([i]dangerPriority[/i], padrão 1): 0 = só o mais perto, 1 = leve, 2 = forte preferência por quem está lutando com você.
+[*][b]Chefes primeiro[/b] ([i]bossPriority[/i], padrão desligado): chefes antes dos capangas.
+[*][b]Alcance corpo a corpo[/b] ([i]meleeRange[/i], padrão 6): alcance da mira automática com arma corpo a corpo; 0 = sem limite.
+[*][b]Antecipar alvos em movimento[/b] ([i]leadTarget[/i], padrão ligado): mira à frente de inimigo em movimento com arco, arma de fogo e arremesso.
+[*][b]Velocidade do projétil (antes do primeiro tiro)[/b] ([i]projectileSpeed[/i], padrão 10): só vale até o mod ver o projétil real da arma; não precisa mexer.
+[*][b]Analógico direito pausa a mira[/b] ([i]stickOverridesAim[/i], padrão ligado): se você mexer o analógico para mirar na mão, a mira automática dá uma pausa.
+[*][b]Virar o personagem para o alvo[/b] ([i]faceTarget[/i], padrão ligado).
+[*][b]Soltar trava sem ver o alvo após[/b] ([i]lockLostSeconds[/i], padrão 1.5): quantos segundos sem enxergar o alvo até a trava soltar.
+[*][b]Círculo no alvo[/b] ([i]highlight[/i], padrão ligado): o anel no alvo.
+[/list]
+Só nos arquivos:
+[list]
+[*][i]toggleKey[/i], [i]lockKey[/i] (padrão F e T), [i]gamepadButton[/i] (padrão RightStickButton), [i]gamepadModifier[/i]: teclas e botão do controle.
+[*][i]debugLogging[/i] (padrão desligado): grava detalhes no Player.log, para investigar problemas.
 [/list]
 
 [h2]Compatibilidade[/h2]
