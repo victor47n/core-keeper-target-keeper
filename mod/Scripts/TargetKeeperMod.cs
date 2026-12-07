@@ -131,7 +131,7 @@ public class TargetKeeperMod : IMod
             ModMenuOption.Choice("Release lock out of sight after", "Soltar trava sem ver o alvo após",
                 new[] { 0f, 0.5f, 1f, 1.5f, 3f, 5f, 10f, 30f }, "{0} s", "{0} s",
                 () => TargetKeeperConfig.LockLostSeconds, TargetKeeperConfig.SetLockLostSeconds),
-            ModMenuOption.Toggle("Target circle", "Círculo no alvo",
+            ModMenuOption.Toggle("Target ring", "Anel no alvo",
                 () => TargetKeeperConfig.Highlight, TargetKeeperConfig.SetHighlight),
         });
     }

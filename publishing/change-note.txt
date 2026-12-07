@@ -14,6 +14,7 @@
 [b]Fixed:[/b]
 [list]
 [*]Accented characters in the Portuguese options menu showed as garbage, and "1º" showed as "?".
+[*]The menu option "Target circle" is now "Target ring" ("Anel no alvo"), since the marker is a ring of arcs.
 [/list]
 
 [b]Workshop page:[/b] the options are now listed with the names shown in the game menu (English and Portuguese), with the file setting in parentheses.

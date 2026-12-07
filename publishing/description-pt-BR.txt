@@ -46,7 +46,7 @@ Abaixo, cada opção aparece com o nome que ela tem no menu do jogo e, entre par
 [*][b]Analógico direito pausa a mira[/b] ([i]stickOverridesAim[/i], padrão ligado): se você mexer o analógico para mirar na mão, a mira automática dá uma pausa.
 [*][b]Virar o personagem para o alvo[/b] ([i]faceTarget[/i], padrão ligado).
 [*][b]Soltar trava sem ver o alvo após[/b] ([i]lockLostSeconds[/i], padrão 1.5): quantos segundos sem enxergar o alvo até a trava soltar.
-[*][b]Círculo no alvo[/b] ([i]highlight[/i], padrão ligado): o anel no alvo.
+[*][b]Anel no alvo[/b] ([i]highlight[/i], padrão ligado): o anel no alvo.
 [/list]
 Só nos arquivos:
 [list]
