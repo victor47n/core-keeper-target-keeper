@@ -19,6 +19,7 @@ Testado no jogo 1.3.1 (mira, trava, controle, antecipação, filtros). Repita de
 | `publishing/PROMPT-CAPA.md` | Prompt usado para gerar a capa |
 | `publishing/upload-config.json` | Campos da Steam (descrição em inglês), lidos pelo PugModUploader |
 | `publishing/description-pt-BR.txt` | Descrição em português, enviada como tradução da Steam |
+| `publishing/change-note.txt` | Nota de atualização da versão (aba "Notas de alteração" da Steam). O `upload-steam.ps1` envia depois de cada upload |
 
 ---
 
@@ -44,6 +45,11 @@ Testado no jogo 1.3.1 (mira, trava, controle, antecipação, filtros). Repita de
 5. Abra a página do item, aceite o acordo do Workshop se pedir, inscreva-se, abra o jogo e teste.
    > Já enviado em 07/12/2026: item **3852530040** (Private), gravado no config. Página: https://steamcommunity.com/sharedfiles/filedetails/?id=3852530040
 6. Funcionando, mude `"Visibility"` para `"Public"` e envie de novo. Coloque o link da Steam no README e no mod.io.
+
+**Nota de atualização:** a cada envio, reescreva `publishing/change-note.txt` com o que mudou nesta versão (Novo / Corrigido / Alterado) e o que continua igual. O uploader oficial não envia nota, então o `upload-steam.ps1` chama a ferramenta `SteamWorkshopTranslate` logo depois. Para mandar só a nota:
+```powershell
+dotnet run --project tools/SteamWorkshopTranslate -- 3852530040 note core-keeper-auto-target/publishing/change-note.txt
+```
 
 Não redirecione a saída do uploader com `2>&1`: o PowerShell 5 trata a primeira linha dele no stderr como erro e para o script.
 
