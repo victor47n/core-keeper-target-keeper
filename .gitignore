@@ -2,3 +2,11 @@
 dist/
 tools/bin/
 tools/obj/
+
+# Steam uploader files (download them from the official SDK, do not commit)
+PugModUploader.exe
+steam_api64.dll
+steam_appid.txt
+
+# Cover original from the image generator (large)
+publishing/cover-source.jpg
