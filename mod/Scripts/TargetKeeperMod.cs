@@ -121,7 +121,7 @@ public class TargetKeeperMod : IMod
                 () => TargetKeeperConfig.MeleeRange, TargetKeeperConfig.SetMeleeRange),
             ModMenuOption.Toggle("Lead moving targets (bows, throwing)", "Antecipar alvos em movimento (arcos, arremesso)",
                 () => TargetKeeperConfig.LeadTarget, TargetKeeperConfig.SetLeadTarget),
-            ModMenuOption.Choice("Projectile speed (before the first shot)", "Velocidade do projétil (antes do 1º tiro)",
+            ModMenuOption.Choice("Projectile speed (before the first shot)", "Velocidade do projétil (antes do primeiro tiro)",
                 new[] { 6f, 8f, 10f, 12f, 16f, 20f, 25f, 30f, 40f }, "{0} tiles/s", "{0} blocos/s",
                 () => TargetKeeperConfig.ProjectileSpeed, TargetKeeperConfig.SetProjectileSpeed),
             ModMenuOption.Toggle("Right stick pauses auto-aim", "Analógico direito pausa a mira",

@@ -1,0 +1,52 @@
+Mira automática e trava de alvo, para mouse e controle. Enquanto você ataca com uma arma, a mira vai sozinha para o inimigo certo: o que está te atacando ou o mais perto. Bichinhos de estimação, animais da fazenda, montarias e criaturas pacíficas nunca viram alvo, e inimigos atrás de parede também não.
+
+O Target Keeper foi refeito do zero, inspirado no mod AutoTarget original, com regras de alvo novas, escritas a partir do próprio código do jogo.
+
+[h2]O que o mod faz[/h2]
+[list]
+[*][b]Mira automática:[/b] com o botão de ataque apertado e uma arma na mão, a mira vai para o melhor inimigo ao alcance.
+[*][b]Trava de alvo:[/b] prende a mira em um inimigo até você soltar. Um anel fino aparece no chão embaixo dele: dourado e girando devagar quando está travado, azul-claro na mira automática.
+[*][b]Só inimigos hostis:[/b] pets, invocações, animais da fazenda, montarias, bichos domesticáveis, criaturas pacíficas e inimigos que não podem levar dano naquele momento são ignorados.
+[*][b]Parede no caminho:[/b] inimigo atrás de parede nunca é escolhido.
+[*][b]Sem personagem preso:[/b] a mira só muda enquanto você ataca com uma arma, então dá para minerar e cavar para qualquer lado sem o personagem ficar virado para um inimigo.
+[*][b]Quem está lutando com você vem primeiro:[/b] primeiro quem acabou de te acertar, depois quem está te perseguindo ou atacando, depois o mais perto. Se quiser, os chefes também vêm antes dos capangas.
+[*][b]Tiro adiantado:[/b] com arco, arma de fogo e armas de arremesso, a mira vai um pouco à frente de inimigo rápido, e o mod descobre sozinho a velocidade do projétil de cada arma no primeiro tiro. Não precisa configurar nada.
+[*][b]Controle:[/b] um toque no analógico direito liga a mira ou passa para o próximo inimigo; segurar solta a trava; segurar mais tempo desliga a mira.
+[*]Para configurar dentro do jogo: [i]Opções > Interface > Target Keeper[/i].
+[/list]
+
+[h2]Controles[/h2]
+[list]
+[*][b]Teclado e mouse:[/b] F liga e desliga a mira automática. T trava o inimigo que está embaixo do cursor; apertar T de novo solta.
+[*][b]Controle:[/b] aperte o analógico direito (R3). Um toque liga a mira, o próximo trava o inimigo seguinte, e assim por diante. Segurar por meio segundo solta a trava (ou desliga a mira, se nada estiver travado). Segurar por 1,5 segundo desliga a mira.
+[*]Se você mexer o analógico direito para mirar na mão, a mira automática dá uma pausa.
+[/list]
+As teclas e o botão do controle podem ser trocados nos arquivos de configuração.
+
+[h2]Quem precisa instalar[/h2]
+Só quem quer a mira. O mod roda no jogo de cada jogador: quem hospeda e os outros jogadores não precisam ter.
+
+[h2]Configuração[/h2]
+O jeito mais fácil é pelo jogo, em [i]Opções > Interface > Target Keeper[/i]. Se preferir, cada opção também é um arquivo na pasta [i]mods/TargetKeeper/[/i], dentro da pasta de saves do Core Keeper ([i]cfg-<opção>.json[/i]; altere o campo [i]"value"[/i]). O jogo relê os arquivos a cada poucos segundos. Algumas opções:
+[list]
+[*][i]autoAimAtStart[/i] (padrão false): já começa o jogo com a mira automática ligada.
+[*][i]targetingRange[/i] (padrão 12): alcance da mira, em blocos.
+[*][i]onlyHostile[/i] (padrão true): só mira em inimigos hostis a você.
+[*][i]dangerPriority[/i] (padrão 1): 0 = só o mais perto, 1 = leve, 2 = forte preferência por quem está lutando com você.
+[*][i]bossPriority[/i] (padrão false): chefes antes dos capangas.
+[*][i]meleeRange[/i] (padrão 6): alcance da mira automática com arma corpo a corpo.
+[*][i]leadTarget[/i] (padrão true): mira à frente de inimigo em movimento, com armas de longe.
+[*][i]requireLineOfSight[/i] (padrão true): ignora inimigos atrás de parede.
+[*][i]toggleKey[/i], [i]lockKey[/i], [i]gamepadButton[/i], [i]gamepadModifier[/i]: teclas e botão do controle.
+[/list]
+
+[h2]Compatibilidade[/h2]
+[list]
+[*]Não use junto com o AutoTarget original: os dois mexeriam na sua mira ao mesmo tempo.
+[*]Depois de uma atualização do jogo, confira se o mod já foi atualizado para a nova versão antes de relatar um problema.
+[/list]
+
+[h2]Código-fonte e créditos[/h2]
+Código-fonte (licença GPL-3.0): [url=https://github.com/victor47n/core-keeper-target-keeper]github.com/victor47n/core-keeper-target-keeper[/url]
+
+Inspirado no mod [url=https://github.com/jnielson9/corekeeper_mod_autotarget]AutoTarget[/url], de jnielson9 (GPL-3.0). O crédito da ideia é todo do autor.

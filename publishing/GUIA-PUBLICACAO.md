@@ -17,7 +17,8 @@ Testado no jogo 1.3.1 (mira, trava, controle, antecipação, filtros). Repita de
 | `publishing/cover.jpg` | Capa enviada: 1280×720, abaixo de 1 MB |
 | `publishing/cover-source.jpg` | Original do Gemini (não é enviado) |
 | `publishing/PROMPT-CAPA.md` | Prompt usado para gerar a capa |
-| `publishing/upload-config.json` | Campos do envio à Steam, lidos pelo PugModUploader |
+| `publishing/upload-config.json` | Campos da Steam (descrição em inglês), lidos pelo PugModUploader |
+| `publishing/description-pt-BR.txt` | Descrição em português, enviada como tradução da Steam |
 
 ---
 
@@ -41,7 +42,16 @@ Testado no jogo 1.3.1 (mira, trava, controle, antecipação, filtros). Repita de
    ```
 4. Se der certo, aparece `SUCCESS_FILE_ID:<número>`. Guarde o número e troque `"FileId": 0` por ele no `upload-config.json`. Sem isso, o próximo envio cria um item novo.
 5. Abra a página do item, aceite o acordo do Workshop se pedir, inscreva-se, abra o jogo e teste.
+   > Já enviado em 07/12/2026: item **3852530040** (Private), gravado no config. Página: https://steamcommunity.com/sharedfiles/filedetails/?id=3852530040
 6. Funcionando, mude `"Visibility"` para `"Public"` e envie de novo. Coloque o link da Steam no README e no mod.io.
+
+Não redirecione a saída do uploader com `2>&1`: o PowerShell 5 trata a primeira linha dele no stderr como erro e para o script.
+
+**Descrição em português (tradução da Steam):** os envios do uploader não mexem na tradução. Com a Steam aberta, na raiz `C:\dev\core-keeper-mod`:
+```powershell
+dotnet run --project tools/SteamWorkshopTranslate -- 3852530040 brazilian "Target Keeper - Mira automática" core-keeper-auto-target/publishing/description-pt-BR.txt
+```
+Ao mudar a descrição em inglês, atualize também o `description-pt-BR.txt` (em português natural, não tradução literal) e rode o comando de novo.
 
 ---
 
